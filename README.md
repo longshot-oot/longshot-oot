@@ -1,7 +1,7 @@
 # longshot-oot
 
 Team MagicBean's static ARM64-to-C recompilation platform (`MagicBeanDev/Longshot`, continuing *Hookshot*), building user-owned Switch 2 *Ocarina of Time* dumps into native Vulkan executables.
-<img width="913" height="829" alt="images1_7779cd" src="https://github.com/user-attachments/assets/41c6a889-55c2-41d8-adac-98e0f377dd49" />
+<img width="213" height="213" alt="images1_7779cd" src="https://github.com/user-attachments/assets/41c6a889-55c2-41d8-adac-98e0f377dd49" />
 <img width="800" height="508" alt="images2_026944" src="https://github.com/user-attachments/assets/11ae1d6e-c039-430c-b801-e88d36a7fe87" />
 
 ## Stable Series Milestones (`v3.1.1`)
